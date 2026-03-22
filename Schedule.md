@@ -20,3 +20,6 @@
 | Sprint 3 | :x: | Ha Van Duc | Performance tuning (ring queue depth, JPEG quality, reconnect logic) |
 | Sprint 3 | :x: | Ha Van Duc | Full system integration test: camera → RPi → TLS → server display |
 | Sprint 3 | :x: | Ha Van Duc | Final project video recording and submission |
+
+## Project Link
+
