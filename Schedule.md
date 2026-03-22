@@ -21,5 +21,6 @@
 | Sprint 3 | :x: | Ha Van Duc | Full system integration test: camera → RPi → TLS → server display |
 | Sprint 3 | :x: | Ha Van Duc | Final project video recording and submission |
 
-## Project Link
+## Project Schedule Link
+https://github.com/users/HaVanDuc2002/projects/3
 
