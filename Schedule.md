@@ -13,8 +13,8 @@
 | --- | --- | --- | --- |
 | Sprint 1 | :heavy_check_mark: | Ha Van Duc | Yocto environment setup (poky kirkstone, meta-raspberrypi, meta-openembedded) |
 | Sprint 1 | :heavy_check_mark: | Ha Van Duc | Build and flash `core-image-aesd` to SD card |
-| Sprint 2 | :heavy_plus_sign: | Ha Van Duc | Add camera streamer application recipe to `meta-aesd` |
-| Sprint 2 | :x: | Ha Van Duc | Test camera frame capture on RPi4B and validate TLS-encrypted frame streaming |
+| Sprint 2 | :heavy_check_mark: | Ha Van Duc | Add camera streamer application recipe to `meta-aesd` |
+| Sprint 2 | :heavy_check_mark: | Ha Van Duc | Test camera frame capture on RPi4B and validate TLS-encrypted frame streaming |
 | Sprint 3 | :x: | Ha Van Duc | Full system integration test: camera → RPi → TLS → server display |
 | Sprint 3 | :x: | Ha Van Duc | Final project video recording and submission |
 
