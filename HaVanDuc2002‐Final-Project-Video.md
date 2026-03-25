@@ -6,7 +6,7 @@ This page provides an overview of Ha Van Duc's AESD Final Project: **Embedded Li
 
 ## Video
 
-See [TODO: insert video link]
+See https://drive.google.com/file/d/1AwdrYFJiemFnneYjKLECK6fQQ8sF6vH8/view?usp=sharing
 
 The video demonstrates:
 
